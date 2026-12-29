@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#14161a">
+<title>{% block title %}{% endblock %} · Photo Swiper</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body data-page="{{ page }}" data-trash="{{ trash_label }}">
+<header>
+  <strong>{{ label }}</strong>
+  <nav aria-label="Pages">
+    <a href="/" {% if page == 'swipe' %}aria-current="page"{% endif %}>Swipe</a>
+    <a href="/review" {% if page == 'review' %}aria-current="page"{% endif %}>Review <b data-count="queued"></b></a>
+    <a href="/removed" {% if page == 'removed' %}aria-current="page"{% endif %}>Removed <b data-count="moved"></b></a>
+    {% if google %}<a href="/google" {% if page == 'google' %}aria-current="page"{% endif %}>Connect</a>{% endif %}
+  </nav>
+</header>
+<main>{% block body %}{% endblock %}</main>
+<p id="say" role="status" aria-live="polite" hidden></p>
+<script src="/static/app.js"></script>
+</body>
+</html>

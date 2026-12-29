@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Swipe{% endblock %}
+{% block body %}
+<h1 class="sr">Swipe: keep or remove</h1>
+<div id="deck"></div>
+<div class="bar">
+  <button class="round no" id="remove" aria-label="Remove (left arrow)" title="Remove (left arrow)"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="round" id="undo" aria-label="Undo (Z)" title="Undo (Z)"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5M4 9h10a6 6 0 010 12h-3"/></svg></button>
+  <button class="round yes" id="keep" aria-label="Keep (right arrow)" title="Keep (right arrow)"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></button>
+</div>
+<p class="note"><span id="progress"></span> <button id="scan" class="link">Look for new photos</button></p>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Connect Google Photos{% endblock %}
+{% block body %}
+<h1>Connect Google Photos</h1>
+<p class="warning"><b>Experimental and unofficial.</b> This uses undocumented requests that can stop working any day, and automating Google Photos may conflict with Google's terms. You decide whether to use it on your account.</p>
+<p id="bridge" role="status">Waiting for the Google Photos tab.</p>
+<ol>
+  <li>On this computer, install a userscript manager such as Tampermonkey in your browser, and allow it to run user scripts.</li>
+  <li><a href="/bridge/photo-swiper.user.js" target="_blank">Install the bridge script</a>. It contains a private pairing key: don't share it.</li>
+  <li>Open Google Photos in that browser, sign in, and reload the tab. A small badge says when it is connected.</li>
+  <li>Leave the tab open and go to <a href="/">Swipe</a>.</li>
+</ol>
+<p class="note">Your Google sign-in stays in that browser. To disconnect, remove the script, stop the app and delete its <code>pairing-key</code> file.</p>
+{% endblock %}

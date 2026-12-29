@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Review{% endblock %}
+{% block body %}
+<h1>Review</h1>
+<p>You swiped these away, but nothing has been moved yet. Tap a photo to keep it after all.</p>
+<div class="actions"><button id="move" class="danger" disabled>Move to trash</button></div>
+<div id="grid" class="grid"></div>
+<dialog id="confirm" aria-labelledby="confirm-text">
+  <p id="confirm-text"></p>
+  <div class="actions"><button id="no">Cancel</button><button id="yes" class="danger">Move</button></div>
+</dialog>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Removed{% endblock %}
+{% block body %}
+<h1>Removed</h1>
+<p>These are in {{ trash_label }}. Tap one to move it back.{% if google %} Google deletes what is in its trash after a while.{% else %} Photo Swiper never deletes them: to free the space, delete that folder yourself.{% endif %}</p>
+<div class="actions"><button id="restore-all" disabled>Move all back</button></div>
+<div id="grid" class="grid"></div>
+{% endblock %}

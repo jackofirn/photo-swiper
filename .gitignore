@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# never commit photos or the app's state
+photo-swiper-demo/
+photo-swiper-trash/
+.photo-swiper/
+pairing-key
+.env
+
+# Local credentials and private keys
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.p12
+*.pfx
+*.pem
